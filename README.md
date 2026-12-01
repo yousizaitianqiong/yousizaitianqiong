@@ -6,13 +6,14 @@
 
 ## 公开项目
 
+- **Graphene PFC Toolkit** 派生自 `abhpc/polygr-pfc`，用于模拟多晶石墨烯。复现指南用固定输入逐点比较单进程 CPU 与双进程 MPI 的密度场，并核对原子坐标。[项目仓库](https://github.com/yousizaitianqiong/graphene-pfc-toolkit) · [复现指南（Markdown 原文）](https://raw.githubusercontent.com/yousizaitianqiong/graphene-pfc-toolkit/main/docs/reproducibility.md)
 - **双模型视觉工作流 Demo** 使用 FastAPI、FFmpeg 和 Dify。用合成媒体和 Mock 接口验证预处理、HTTP 接口和工作流编排。[项目仓库](https://github.com/yousizaitianqiong/vision-dual-model-workflow)
 - **Yukie Head Pet** 是为 Codex 制作的原创动画桌宠，提供 Python 打包和 PowerShell 安装工具。[项目仓库](https://github.com/yousizaitianqiong/yukie-head-pet) · [v1.0.0 发布](https://github.com/yousizaitianqiong/yukie-head-pet/releases/tag/v1.0.0)
 
 ## 开源贡献
 
 - **IOR** · 修复 MPI-IO 合并传输并支持中断，修正未完成重复测量时的统计汇总。[已合并 #561](https://github.com/hpc/ior/pull/561) · [已合并 #550](https://github.com/hpc/ior/pull/550)
-- **hypre** · 修复初始化前调用 `HYPRE_Finalize` 的行为。[已合并 #1621](https://github.com/hypre-space/hypre/pull/1621)
+- **hypre** · 修复初始化前调用 `HYPRE_Finalize` 的行为。修复 SSAMG 达到迭代上限后可能把最终相对残差误报为零的问题。[已合并 #1621](https://github.com/hypre-space/hypre/pull/1621) · [已合并 #1641](https://github.com/hypre-space/hypre/pull/1641)
 - **MFEM** · 修复 `ParSubMesh` 中旋转共享面的朝向处理。[已合并 #5518](https://github.com/mfem/mfem/pull/5518)
 
 <a href="https://ghfind.com/u/yousizaitianqiong?ref=badge">
