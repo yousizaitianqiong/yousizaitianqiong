@@ -12,6 +12,7 @@
 
 ## 开源贡献
 
+- **GMT** · 修复 `-funsigned-char` 构建下 `grdcontour` 绘制跨接缝等高线时多画横线的问题。[已合并 #9358](https://github.com/GenericMappingTools/gmt/pull/9358)
 - **IOR** · 修复 MPI-IO 合并传输并支持中断，修正未完成重复测量时的统计汇总。[已合并 #561](https://github.com/hpc/ior/pull/561) · [已合并 #550](https://github.com/hpc/ior/pull/550)
 - **hypre** · 修复初始化前调用 `HYPRE_Finalize` 的行为。修复 SSAMG 达到迭代上限后可能把最终相对残差误报为零的问题。[已合并 #1621](https://github.com/hypre-space/hypre/pull/1621) · [已合并 #1641](https://github.com/hypre-space/hypre/pull/1641)
 - **MFEM** · 修复 `ParSubMesh` 中旋转共享面的朝向处理。[已合并 #5518](https://github.com/mfem/mfem/pull/5518)
